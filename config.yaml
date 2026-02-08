@@ -1,0 +1,10 @@
+image_path: "images/play_button.png"
+search_region:
+  x: 0
+  y: 0
+  width: 1920
+  height: 1080
+check_interval: 0.5      # seconds between checks
+match_threshold: 0.8     # 0.0-1.0 confidence level
+log_file: "clicks.log"   # log file path
+click_cooldown: 3.0      # seconds to wait after clicking before checking again
